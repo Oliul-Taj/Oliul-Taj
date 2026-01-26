@@ -1,5 +1,5 @@
 ## Hi there 👋
-I am Mister Oliul Pasa Taj
+I am Mir Oliul Pasha Taj
 
 <!--
 **Oliul-Taj/Oliul-Taj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
