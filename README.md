@@ -1,17 +1,100 @@
-## Hi there 👋
-I am Mir Oliul Pasha Taj
+<h1 align="center">Mir Oliul Pasha Taj</h1>
+<p align="center">
+  <b>ETE Engineer · Computer Vision & ML × Industrial Hardware · Published Researcher</b><br>
+  Winner, AI Hackathon 2025 · 6th of 119 teams, ITU UMC Data Hackathon 2026
+</p>
+<p align="center">
+  <a href="https://oliultaj.com"><img src="https://img.shields.io/badge/Website-oliultaj.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/mir-oliul-pasha-taj"><img src="https://img.shields.io/badge/LinkedIn-mir--oliul--pasha--taj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:oliultaj@gmail.com"><img src="https://img.shields.io/badge/Email-oliultaj%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
 
-<!--
-**Oliul-Taj/Oliul-Taj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 👋 About me
+I'm an Electronics & Telecommunication engineer from **RUET** who works where intelligent software meets industrial hardware. I build computer-vision and ML-driven systems, from automated 3D print farms to CV-integrated underwater ROVs, and take them from algorithm to working machine. I'm a published researcher and a technical team lead who likes hands-on, field-tested engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔧 Currently: **Engineer at TechnoWren**, running multi-printer 3D print operations and CNC laser cutting, assembling products and presenting to clients
+- 🔬 Research interests: low-fidelity robotics, computer vision on constrained hardware, IoT monitoring
+- 🌱 Outside work: President of CRC Dhaka Branch, running education, clothing and food drives for underserved children
+
+---
+
+### 💼 Experience
+| Role | Organisation | Period |
+|---|---|---|
+| **Engineer** | TechnoWren, Rajshahi | Nov 2023 – Present |
+| **Consultant (Part-time)** | Brain Stormers, Dhaka | Jun 2024 – Dec 2024 |
+| **Intern, Design & Automation** | THiNK Ltd., Dhaka | 2023 |
+
+- **TechnoWren:** Monitoring multiple 3D-printing operations, operating CNC laser cutters, project documentation and execution, product assembly, client presentations, and work with partner engineering firms.
+- **Brain Stormers:** Encouraging high-school students to explore science, maths and programming through real-world examples. Also brand building and business-strategy development.
+- **THiNK Ltd.:** Antenna design and Siemens PLC automation (STL and Ladder), including installation and wireless testing.
+
+---
+
+### 🛠️ Skills
+**Programming**  
+![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Assembly](https://img.shields.io/badge/Assembly-6E4C13?style=flat-square) ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white) ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=white) ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+
+**AI / ML & Vision**  
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO-00FFFF?style=flat-square) ![Object Tracking](https://img.shields.io/badge/Object%20Tracking-555555?style=flat-square) ![Anomaly Detection](https://img.shields.io/badge/Anomaly%20Detection-555555?style=flat-square)
+
+**Automation & Control**  
+![PLC (Ladder / STL)](https://img.shields.io/badge/PLC%20(Ladder%20%2F%20STL)-009999?style=flat-square&logo=siemens&logoColor=white) ![Sensor Calibration](https://img.shields.io/badge/Sensor%20Calibration-555555?style=flat-square) ![I/O Testing](https://img.shields.io/badge/I%2FO%20Testing-555555?style=flat-square)
+
+**Engineering Design**  
+![SolidWorks](https://img.shields.io/badge/SolidWorks-DA291C?style=flat-square&logo=dassaultsystemes&logoColor=white) ![3D Printing](https://img.shields.io/badge/3D%20Printing-F7931E?style=flat-square) ![EasyEDA](https://img.shields.io/badge/EasyEDA-1765E3?style=flat-square) ![Proteus](https://img.shields.io/badge/Proteus-1F4E79?style=flat-square) ![ANSYS HFSS](https://img.shields.io/badge/ANSYS%20HFSS-FFB71B?style=flat-square&logo=ansys&logoColor=white) ![ROS](https://img.shields.io/badge/ROS-22314E?style=flat-square&logo=ros&logoColor=white)
+
+**Networking**  
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white) ![Ethernet/IP](https://img.shields.io/badge/Ethernet%2FIP-555555?style=flat-square) ![PROFINET](https://img.shields.io/badge/PROFINET-555555?style=flat-square) ![COMSOL (Fiber Optics)](https://img.shields.io/badge/COMSOL%20(Fiber%20Optics)-368CCB?style=flat-square)
+
+---
+
+### 🚀 Featured projects
+| Project | What it is | Stack |
+|---|---|---|
+| [**Connectiva**](https://github.com/Oliul-Taj/connectiva) | ML and control-theory engine that maps Bangladesh's digital divide district by district and builds policy roadmaps. **6th of 119 teams, ITU UMC Data Hackathon 2026** | Python · scikit-learn · Flask · React · Leaflet |
+| [**CHCS / NCHDS**](https://github.com/Oliul-Taj/CHCS) | Prototype national health-record system with five role-based portals, an epidemic map and hospital grading | Flask · SQLite · Leaflet · Vercel |
+| [**Mud Rover**](https://github.com/Oliul-Taj/mud-rover-tough-terrain-rover) | Compact low-cost rover for sand, mud and slopes. Published in Springer LNNS · 2nd Runner-Up, Robotronics 1.0 | ATmega · ESP32 · custom PCB |
+| [**ShotSort**](https://github.com/Oliul-Taj/shotsort) | File and media sorting toolkit with a cleaner (desktop scripts and an Android app) | Python · Kotlin · Shell |
+| [**pc-cleanup**](https://github.com/Oliul-Taj/pc-cleanup) | Free, open-source, no-bloat disk and memory cleanup plus a system-health toolkit for Linux and Windows | Shell · PowerShell |
+
+**Other work:** Industrial 3D print farm automation (multi-printer orchestration, failure prediction, remote dashboard) · Low-fidelity underwater ROV with real-time CV (thesis) · IoT aqua monitoring with ML failure alerts · Industry-grade modular temperature sensing and heating unit · Bone imaging (X-ray) unit · Line-follower, obstacle-avoider, mud-rover and drone builds as team lead
+
+---
+
+### 📄 Publications
+1. **M. O. P. Taj, M. R. Hassen**, "Design Implication of a Compact-Sized, Low-Fidelity Rover for Tough Terrain Exploration," *Proc. 2nd Int. Conf. on Big Data, IoT and Machine Learning (BIM 2023)*, LNNS vol. 867, Springer, 2024, pp. 123–138. [DOI](https://doi.org/10.1007/978-981-99-8937-9_9) · [Repo](https://github.com/Oliul-Taj/mud-rover-tough-terrain-rover)
+2. J. Nayeem, **M. O. P. Taj**, M. S. Mahmud, F. Hossain, A. A. Arabi, "Implementation of Computer Vision in Low Fidelity Robots: Analysis, Challenges, and Design Implications," *2022 9th NAFOSTED Conference on Information and Computer Science (NICS)*, IEEE, 2022, pp. 339–344. [DOI](https://doi.org/10.1109/NICS56915.2022.10013428)
+
+---
+
+### 🏆 Achievements
+- 🥇 **Winner**, AI Hackathon 2025, Bangladesh Innovation Conclave
+- 🌍 **6th internationally**, ITU UMC Data Hackathon 2026 (out of 119 international teams)
+- 🥈 **1st Runner-Up**, UIHP RUET IC-04 (2025), advancing to the national top 100
+- 🏅 **12th of 450 teams**, BD Apps National Hackathon (2022)
+- 🤖 **Finalist**, Cozmo Clench, Techfest IIT Bombay (2019–20)
+- 🥉 **2nd Runner-Up**, Mud Rover, Robotronics 1.0 (2019)
+
+---
+
+### 🎓 Education
+- **B.Sc. in Electronics & Telecommunication Engineering**, Rajshahi University of Engineering & Technology (RUET), 2025
+- **Higher Secondary Certificate**, Uttara High School and College, Dhaka, 2017 (GPA 5.00/5.00)
+
+**Training:** Business Development, Strategy Management & Negotiation (UIHP RUET) · Automation through PLC Control (THiNK Group) · CAD Design & 3D Printing (CADD CORE) · Multilayer PCB Design (RUET)
+
+### 🤝 Leadership
+- **President**, CRC Dhaka Branch (2021 – Present): education, clothing and food distribution for underserved children
+- **Guest Speaker**, SCADAR RUET (2024): 3D printing and design engineering
+- **Promotional Officer**, ETEchnovation 2K22: event promotion, fundraising and coordination
+- Science and maths mentoring since 2015 · blood donor (Nirob, 2018–) · civic clean-up (BD Clean, 2018)
+
+---
+
+### 📫 Get in touch
+Open to engineering roles, research collaboration and hardware + AI projects.
+**Email:** [oliultaj@gmail.com](mailto:oliultaj@gmail.com) · **LinkedIn:** [mir-oliul-pasha-taj](https://www.linkedin.com/in/mir-oliul-pasha-taj) · **Web:** [oliultaj.com](https://oliultaj.com)
+
