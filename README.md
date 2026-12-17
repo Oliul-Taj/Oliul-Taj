@@ -14,7 +14,7 @@
 ### 👋 About me
 I'm an Electronics & Telecommunication engineer from **RUET** who works where intelligent software meets industrial hardware. I build computer-vision and ML-driven systems, from automated 3D print farms to CV-integrated underwater ROVs, and take them from algorithm to working machine. I'm a published researcher and a technical team lead who likes hands-on, field-tested engineering.
 
-- 🔧 Currently: **Business Development Engineer at THiNK Global Ltd.**, running multi-printer 3D print operations and CNC laser cutting, assembling products and presenting to clients
+- 🔧 Currently: working in a startup where business development engineering includes multi-printer 3D print operations and CNC laser cutting, assembling products and presenting required customized R&D solutions to clients
 - 🔬 Research interests: low-fidelity robotics, computer vision on constrained hardware, IoT monitoring
 - 🌱 Outside work: President of CRC Dhaka Branch, running education, clothing and food drives for underserved children
 
