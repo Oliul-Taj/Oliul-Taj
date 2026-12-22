@@ -7,6 +7,7 @@
   <a href="https://oliultaj.com"><img src="https://img.shields.io/badge/Website-oliultaj.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/mir-oliul-pasha-taj"><img src="https://img.shields.io/badge/LinkedIn-mir--oliul--pasha--taj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:oliultaj@gmail.com"><img src="https://img.shields.io/badge/Email-oliultaj%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="mailto:oliulpasha@gmail.com"><img src="https://img.shields.io/badge/Email-oliulpasha%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
 ---
@@ -72,11 +73,11 @@ I'm an Electronics & Telecommunication engineer from **RUET** who works where in
 ---
 
 ### 🏆 Achievements
-- 🥇 **Winner**, AI Hackathon 2025, Bangladesh Innovation Conclave
 - 🌍 **6th internationally**, ITU UMC Data Hackathon 2026 (out of 119 international teams)
+- 🥇 **Winner**, AI Hackathon 2025, Bangladesh Innovation Conclave
 - 🥈 **1st Runner-Up**, UIHP RUET IC-04 (2025), advancing to the national top 100
 - 🏅 **12th of 450 teams**, BD Apps National Hackathon (2022)
-- 🤖 **Finalist**, Cozmo Clench, Techfest IIT Bombay (2019–20)
+- 🤖 **Top 15 finalist**, "Cozmo Clench", Techfest, IIT Bombay (2020)
 - 🥉 **2nd Runner-Up**, Mud Rover, Robotronics 1.0 (2019)
 
 ---
@@ -97,5 +98,5 @@ I'm an Electronics & Telecommunication engineer from **RUET** who works where in
 
 ### 📫 Get in touch
 Open to engineering roles, research collaboration and hardware + AI projects.
-**Email:** [oliultaj@gmail.com](mailto:oliultaj@gmail.com) · **LinkedIn:** [mir-oliul-pasha-taj](https://www.linkedin.com/in/mir-oliul-pasha-taj) · **Web:** [oliultaj.com](https://oliultaj.com)
+**Email:** [oliultaj@gmail.com](mailto:oliultaj@gmail.com) · [oliulpasha@gmail.com](mailto:oliulpasha@gmail.com) · **LinkedIn:** [mir-oliul-pasha-taj](https://www.linkedin.com/in/mir-oliul-pasha-taj) · **Web:** [oliultaj.com](https://oliultaj.com)
 
