@@ -4,7 +4,6 @@
   Winner, AI Hackathon 2025 · 6th of 119 teams, ITU UMC Data Hackathon 2026
 </p>
 <p align="center">
-  <a href="https://oliultaj.com"><img src="https://img.shields.io/badge/Website-oliultaj.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/mir-oliul-pasha-taj"><img src="https://img.shields.io/badge/LinkedIn-mir--oliul--pasha--taj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:oliultaj@gmail.com"><img src="https://img.shields.io/badge/Email-oliultaj%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="mailto:oliulpasha@gmail.com"><img src="https://img.shields.io/badge/Email-oliulpasha%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
@@ -15,9 +14,9 @@
 ### 👋 About me
 I'm an Electronics & Telecommunication engineer from **RUET** who works where intelligent software meets industrial hardware. I build computer-vision and ML-driven systems, from automated 3D print farms to CV-integrated underwater ROVs, and take them from algorithm to working machine. I'm a published researcher and a technical team lead who likes hands-on, field-tested engineering.
 
-- 🔧 Currently: Working in a startup environment where business development and engineering converge in a cross-functional role, contributing to R&D initiatives, client engagement, business documentation, and the management of multi-printer 3D printing and CNC laser-cutting operations. Responsibilities also include product assembly, technical coordination, and presenting tailored R&D and engineering solutions to meet specific client requirements.
-- 🔬 Research interests: low-fidelity robotics, computer vision on constrained hardware, IoT monitoring
-- 🌱 Outside work: President of CRC Dhaka Branch, running education, clothing and food drives for underserved children
+- 💼 **Currently:** Business Development Engineer at THiNK Global Ltd., Dhaka, in a cross-functional role between business development and engineering: R&D initiatives, client engagement and business documentation, and managing multi-printer 3D printing and CNC laser-cutting operations.
+- 🔬 **Research interests:** low-fidelity robotics, computer vision on constrained hardware, IoT monitoring
+- 🌱 **Outside work:** President of CRC Dhaka Branch, running education, clothing and food drives for underserved children
 
 ---
 
@@ -57,18 +56,26 @@ I'm an Electronics & Telecommunication engineer from **RUET** who works where in
 | Project | What it is | Stack |
 |---|---|---|
 | [**Connectiva**](https://github.com/Oliul-Taj/connectiva) | ML and control-theory engine that maps Bangladesh's digital divide district by district and builds policy roadmaps. **6th of 119 teams, ITU UMC Data Hackathon 2026** | Python · scikit-learn · Flask · React · Leaflet |
+| [**QASIM**](https://github.com/Oliul-Taj/QASIM) | Mobile app that turns a photo of a hand-drawn circuit into simulated node voltages. **Winner, AI Hackathon 2025** | YOLOv8 · CRNN · OpenCV · NGSPICE · FastAPI · Flutter |
+| [**Mud Rover**](https://github.com/Oliul-Taj/mud-rover-tough-terrain-rover) | Compact low-cost rover for sand, mud and slopes. **Published in Springer LNNS** · 2nd Runner-Up, Robotronics 1.0 | ATmega · ESP32 · custom PCB |
+| [**Tokai**](https://github.com/Oliul-Taj/low-fidelity-robot-computer-vision) | Low-cost robot that finds and picks up waste bottles using deep-learning object detection. **IEEE NICS 2022 paper** | YOLOv4 · ESP32 · computer vision |
+| [**Underwater ROV**](https://github.com/Oliul-Taj/underwater-rov-computer-vision) | Low-cost underwater robot built from PVC and off-the-shelf parts, with on-board computer vision. **B.Sc. thesis, RUET** | ESP32-CAM · YOLOv8 · PVC frame |
 | [**CHCS / NCHDS**](https://github.com/Oliul-Taj/CHCS) | Prototype national health-record system with five role-based portals, an epidemic map and hospital grading | Flask · SQLite · Leaflet · Vercel |
-| [**Mud Rover**](https://github.com/Oliul-Taj/mud-rover-tough-terrain-rover) | Compact low-cost rover for sand, mud and slopes. Published in Springer LNNS · 2nd Runner-Up, Robotronics 1.0 | ATmega · ESP32 · custom PCB |
-| [**ShotSort**](https://github.com/Oliul-Taj/shotsort) | File and media sorting toolkit with a cleaner (desktop scripts and an Android app) | Python · Kotlin · Shell |
-| [**pc-cleanup**](https://github.com/Oliul-Taj/pc-cleanup) | Free, open-source, no-bloat disk and memory cleanup plus a system-health toolkit for Linux and Windows | Shell · PowerShell |
 
-**Other work:** Industrial 3D print farm automation (multi-printer orchestration, failure prediction, remote dashboard) · Low-fidelity underwater ROV with real-time CV (thesis) · IoT aqua monitoring with ML failure alerts · Industry-grade modular temperature sensing and heating unit · Bone imaging (X-ray) unit · Line-follower, obstacle-avoider, mud-rover and drone builds as team lead
+**More projects**
+| Area | Repositories |
+|---|---|
+| Software tools | [ShotSort](https://github.com/Oliul-Taj/shotsort): sorts screenshots, photos and downloads into topic folders (Android, Windows, Linux) · [pc-cleanup](https://github.com/Oliul-Taj/pc-cleanup): cache and temp-file cleaner for Linux and Windows |
+| Platforms and apps | [AgriConnect](https://github.com/Oliul-Taj/agriconnect-agri-platform): farmer-support platform prototype · [Medha AI](https://github.com/Oliul-Taj/medha-ai-exam-companion): exam-prep app with a Gemini tutor · [Selai Apa](https://github.com/Oliul-Taj/selai-apa-tailoring-app): tailoring app concept, 12th of 450, bdapps National Hackathon 2022 |
+| Embedded, IoT and 3D printing | [Klipper 3D print farm](https://github.com/Oliul-Taj/klipper-3d-print-farm) · [PID temperature controller](https://github.com/Oliul-Taj/pid-temperature-controller) · [IoT aquatic monitoring](https://github.com/Oliul-Taj/iot-aquatic-monitoring-esp8266) · [Automated aquarium](https://github.com/Oliul-Taj/automated-aquarium-system) · [Greenhouse hydroponics logger](https://github.com/Oliul-Taj/greenhouse-hydroponics-rpi) · [Smart helmet accident alert](https://github.com/Oliul-Taj/smart-helmet-accident-alert) · [Eco Makers recycled filament](https://github.com/Oliul-Taj/eco-makers-recycled-filament) |
+
+**Industry work:** Industry-grade modular temperature sensing and heating unit · Bone imaging (X-ray) unit · Line-follower, obstacle-avoider, mud-rover and drone builds as team lead
 
 ---
 
 ### 📄 Publications
 1. **M. O. P. Taj, M. R. Hassen**, "Design Implication of a Compact-Sized, Low-Fidelity Rover for Tough Terrain Exploration," *Proc. 2nd Int. Conf. on Big Data, IoT and Machine Learning (BIM 2023)*, LNNS vol. 867, Springer, 2024, pp. 123–138. [DOI](https://doi.org/10.1007/978-981-99-8937-9_9) · [Repo](https://github.com/Oliul-Taj/mud-rover-tough-terrain-rover)
-2. J. Nayeem, **M. O. P. Taj**, M. S. Mahmud, F. Hossain, A. A. Arabi, "Implementation of Computer Vision in Low Fidelity Robots: Analysis, Challenges, and Design Implications," *2022 9th NAFOSTED Conference on Information and Computer Science (NICS)*, IEEE, 2022, pp. 339–344. [DOI](https://doi.org/10.1109/NICS56915.2022.10013428)
+2. J. Nayeem, **M. O. P. Taj**, M. S. Mahmud, F. Hossain, A. A. Arabi, "Implementation of Computer Vision in Low Fidelity Robots: Analysis, Challenges, and Design Implications," *2022 9th NAFOSTED Conference on Information and Computer Science (NICS)*, IEEE, 2022, pp. 339–344. [DOI](https://doi.org/10.1109/NICS56915.2022.10013428) · [Repo](https://github.com/Oliul-Taj/low-fidelity-robot-computer-vision)
 
 ---
 
@@ -98,5 +105,4 @@ I'm an Electronics & Telecommunication engineer from **RUET** who works where in
 
 ### 📫 Get in touch
 Open to engineering roles, research collaboration and hardware + AI projects.
-**Email:** [oliultaj@gmail.com](mailto:oliultaj@gmail.com) · [oliulpasha@gmail.com](mailto:oliulpasha@gmail.com) · **LinkedIn:** [mir-oliul-pasha-taj](https://www.linkedin.com/in/mir-oliul-pasha-taj) · **Web:** [oliultaj.com](https://oliultaj.com)
-
+**Email:** [oliultaj@gmail.com](mailto:oliultaj@gmail.com) · [oliulpasha@gmail.com](mailto:oliulpasha@gmail.com) · **LinkedIn:** [mir-oliul-pasha-taj](https://www.linkedin.com/in/mir-oliul-pasha-taj)
