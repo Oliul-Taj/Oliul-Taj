@@ -14,7 +14,7 @@
 ### 👋 About me
 I'm an Electronics & Telecommunication engineer from **RUET** who works where intelligent software meets industrial hardware. I build computer-vision and ML-driven systems, from automated 3D print farms to CV-integrated underwater ROVs, and take them from algorithm to working machine. I'm a published researcher and a technical team lead who likes hands-on, field-tested engineering.
 
-- 💼 **Currently:** Business Development Engineer at THiNK Global Ltd., Dhaka, in a cross-functional role between business development and engineering: R&D initiatives, client engagement and business documentation, and managing multi-printer 3D printing and CNC laser-cutting operations.
+- 💼 **Currently:** Business Development Engineer at an engineering and technology company in Dhaka, in a cross-functional role between business development and engineering: R&D initiatives, client engagement and business documentation, and managing multi-printer 3D printing and CNC laser-cutting operations.
 - 🔬 **Research interests:** low-fidelity robotics, computer vision on constrained hardware, IoT monitoring
 - 🌱 **Outside work:** President of CRC Dhaka Branch, running education, clothing and food drives for underserved children
 
@@ -23,7 +23,7 @@ I'm an Electronics & Telecommunication engineer from **RUET** who works where in
 ### 💼 Experience
 | Role | Organisation | Period |
 |---|---|---|
-| **Business Development Engineer** | THiNK Global Ltd., Dhaka | Sep 2026 – Present |
+| **Business Development Engineer** | An engineering and technology company, Dhaka | Sep 2026 – Present |
 | **Engineer** | TechnoWren, Rajshahi | Nov 2023 – Jan 2026 |
 | **Consultant (Part-time)** | Brain Stormers, Dhaka | Jun 2024 – Dec 2024 |
 | **Intern, Design & Automation** | THiNK Ltd., Dhaka | 2023 |
