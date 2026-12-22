@@ -15,7 +15,7 @@
 ### 👋 About me
 I'm an Electronics & Telecommunication engineer from **RUET** who works where intelligent software meets industrial hardware. I build computer-vision and ML-driven systems, from automated 3D print farms to CV-integrated underwater ROVs, and take them from algorithm to working machine. I'm a published researcher and a technical team lead who likes hands-on, field-tested engineering.
 
-- 🔧 Currently: working in a startup where business development engineering includes multi-printer 3D print operations and CNC laser cutting, assembling products and presenting required customized R&D solutions to clients
+- 🔧 Currently: Working in a startup environment where business development and engineering converge in a cross-functional role, contributing to R&D initiatives, client engagement, business documentation, and the management of multi-printer 3D printing and CNC laser-cutting operations. Responsibilities also include product assembly, technical coordination, and presenting tailored R&D and engineering solutions to meet specific client requirements.
 - 🔬 Research interests: low-fidelity robotics, computer vision on constrained hardware, IoT monitoring
 - 🌱 Outside work: President of CRC Dhaka Branch, running education, clothing and food drives for underserved children
 
