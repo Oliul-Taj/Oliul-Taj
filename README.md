@@ -23,7 +23,8 @@ I'm an Electronics & Telecommunication engineer from **RUET** who works where in
 ### 💼 Experience
 | Role | Organisation | Period |
 |---|---|---|
-| **Engineer** | TechnoWren, Rajshahi | Nov 2023 – Present |
+| **Business Development Engineer** | THiNK Global Ltd., Dhaka | Sep 2026 – Present |
+| **Engineer** | TechnoWren, Rajshahi | Nov 2023 – Jan 2026 |
 | **Consultant (Part-time)** | Brain Stormers, Dhaka | Jun 2024 – Dec 2024 |
 | **Intern, Design & Automation** | THiNK Ltd., Dhaka | 2023 |
 
