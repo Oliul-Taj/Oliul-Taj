@@ -14,7 +14,7 @@
 ### 👋 About me
 I'm an Electronics & Telecommunication engineer from **RUET** who works where intelligent software meets industrial hardware. I build computer-vision and ML-driven systems, from automated 3D print farms to CV-integrated underwater ROVs, and take them from algorithm to working machine. I'm a published researcher and a technical team lead who likes hands-on, field-tested engineering.
 
-- 💼 **Currently:** Business Development Engineer at an Industrial IoT & Automation Firm (Confidential) in Dhaka, in a cross-functional role between business development and engineering: R&D initiatives, client engagement and business documentation, and managing multi-printer 3D printing and CNC laser-cutting operations.
+- 💼 **Currently:** - 💼 **Currently:** Business Development Engineer at an industrial IoT & automation firm in Dhaka (Confidential), bridging client needs with Embedded Systems, Mechanical, and Software/IT teams across technical scoping, proposals and tenders, client demos, R&D initiatives, and rapid prototyping.
 - 🔬 **Research interests:** low-fidelity robotics, computer vision on constrained hardware, IoT monitoring
 - 🌱 **Outside work:** President of CRC Dhaka Branch, running education, clothing and food drives for underserved children
 
