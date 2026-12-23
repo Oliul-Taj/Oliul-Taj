@@ -17,6 +17,7 @@ I'm an Electronics & Telecommunication engineer from **RUET** who works where in
 - 💼 **Currently:** Business Development Engineer at an industrial IoT & automation firm in Dhaka (Confidential), bridging client needs with Embedded Systems, Mechanical, and Software/IT teams across technical scoping, proposals and tenders, client demos, R&D initiatives, and rapid prototyping.
 - 🔬 **Research interests:** low-fidelity robotics, computer vision on constrained hardware, IoT monitoring
 - 🌱 **Outside work:** President of CRC Dhaka Branch, running education, clothing and food drives for underserved children
+- 🏆 **Competitions:** I have taken part in 8 competitions so far, with 2 international achievements (6th of 119 teams at the ITU UMC Data Hackathon 2026, and Top 15 finalist at Techfest, IIT Bombay) and 4 national achievements, including winning the AI Hackathon 2025.
 
 ---
 
@@ -25,10 +26,11 @@ I'm an Electronics & Telecommunication engineer from **RUET** who works where in
 |---|---|---|
 | **Business Development Engineer** | Industrial IoT & Automation Firm (Confidential), Dhaka | Sep 2026 – Present |
 | **Engineer** | TechnoWren, Rajshahi | Nov 2023 – Jan 2026 |
+| **Brand Manager Intern** | TechnoWren, Rajshahi | 15 Mar 2023 – 15 May 2023 |
 | **Consultant (Part-time)** | Brain Stormers, Dhaka | Jun 2024 – Dec 2024 |
 | **Intern, Design & Automation** | THiNK Ltd., Dhaka | 2023 |
 
-- **TechnoWren:** Monitoring multiple 3D-printing operations, operating CNC laser cutters, project documentation and execution, product assembly, client presentations, and work with partner engineering firms.
+- **TechnoWren:** Completed a Brand Manager internship from 15 March 2023 to 15 May 2023, then joined as Engineer in November 2023. As Engineer: monitoring multiple 3D-printing operations, operating CNC laser cutters, project documentation and execution, product assembly, client presentations, and work with partner engineering firms.
 - **Brain Stormers:** Encouraging high-school students to explore science, maths and programming through real-world examples. Also brand building and business-strategy development.
 - **THiNK Ltd.:** Antenna design and Siemens PLC automation (STL and Ladder), including installation and wireless testing.
 
@@ -91,12 +93,29 @@ I'm an Electronics & Telecommunication engineer from **RUET** who works where in
 ---
 
 ### 📜 Certificates
+
+#### 🏆 Competitive
+| Level | Certificate | Result | Issuer | Year | File |
+|---|---|---|---|---|---|
+| 🌍 International | Data Hackathon: Bridging the digital divide by uncovering digital deserts | 6th of 119 international teams | ITU Academy | 2026 | [View](certificates/competitive/2026-itu-academy-data-hackathon.jpg) |
+| 🌍 International | Cozmo Clench competition | Top 15 finalist | Techfest, IIT Bombay | 2020 | [View](certificates/competitive/2020-techfest-iit-bombay-cozmo-clench.jpg) |
+| 🇧🇩 National | bdapps National Hackathon 2022 (team leader) | Finalist, Gala Round (12th of 450 teams) | bdapps, Robi Axiata Ltd. | 2022 | [View](certificates/competitive/2022-bdapps-national-hackathon-finalist.jpg) |
+
+#### 📘 Course Completion
 | Certificate | Issuer | Year | File |
 |---|---|---|---|
-| Data Hackathon: Bridging the digital divide by uncovering digital deserts, participation | ITU Academy | 2026 | [View](https://github.com/Oliul-Taj/connectiva/blob/main/docs/certificates/itu-academy-data-hackathon-participation.jpg) |
-| bdapps National Hackathon 2022, finalist of the Gala Round (team leader) | bdapps, Robi Axiata Ltd. | 2022 | [View](certificates/2022-bdapps-national-hackathon-finalist.jpg) |
-| Cozmo Clench competition, participation | Techfest, IIT Bombay | 2020 | [View](certificates/2020-techfest-iit-bombay-cozmo-clench.jpg) |
-| Part Design and Creation using SolidWorks and 3D Printing, 10-hour instructor-led course | CADD CORE Training Institute | 2020 | [View](certificates/2020-cadd-core-solidworks-3d-printing.jpg) |
+| Workshop on PCB Design & Fabrication | Department of ETE, RUET | 2022 | [View](certificates/course-completion/2022-ruet-ete-pcb-design-fabrication-training.jpg) |
+| Workshop on Fundamentals of Internet of Things | RUET IoT Club and Department of EEE, RUET | 2022 | [View](certificates/course-completion/2022-ruet-iot-club-fundamentals-of-iot.jpg) |
+| Build Your Own Startup, online course | 10 Minute School | 2021 | [View](certificates/course-completion/2021-10-minute-school-build-your-own-startup.jpg) |
+| Part Design and Creation using SolidWorks and 3D Printing, 10-hour instructor-led course | CADD CORE Training Institute | 2020 | [View](certificates/course-completion/2020-cadd-core-solidworks-3d-printing.jpg) |
+| Industrial visit to the HVDC Back to Back Station, Bheramara, Kushtia | IEEE RUET IAS SBC and IEEE RUET SB | 2020 | [View](certificates/course-completion/2020-ieee-industrial-visit-hvdc-station.jpg) |
+| Workshop on Skill Development on Robotics | Bangladesh Hi-Tech Park Authority and Bangladesh Robotics Foundation, at RUET | 2019 | [View](certificates/course-completion/2019-ruet-hi-tech-park-skill-development-robotics.jpg) |
+
+#### 🤝 Contribution
+| Certificate | Role | Issuer | Year | File |
+|---|---|---|---|---|
+| ETEchnovation 2K22 | Organizer | Department of ETE, RUET | 2022 | [View](certificates/contribution/2022-etechnovation-organizer.jpg) |
+| Certificate of Appreciation | Class Representative | Department of ETE, RUET | 2019 | [View](certificates/contribution/2019-ruet-ete-class-representative.jpg) |
 
 To add a certificate, see [certificates/README.md](certificates/README.md).
 

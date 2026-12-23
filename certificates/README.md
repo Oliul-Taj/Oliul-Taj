@@ -1,9 +1,20 @@
 # Certificates
 
-Certificate files linked from the Certificates table in the profile [README](../README.md).
+All certificates live here, grouped into three folders, and are linked from the Certificates section of the profile [README](../README.md).
 
-To add a new certificate:
+| Folder | What goes in it |
+|---|---|
+| [`competitive/`](competitive/) | National and international competitions where you won, placed, or were a finalist |
+| [`course-completion/`](course-completion/) | Courses completed, technical training, workshops, and industrial or site visits |
+| [`contribution/`](contribution/) | Organizing, leadership, speaking, and social contribution |
 
-1. Upload the file to this folder and name it `YYYY-short-name.jpg`, `.png` or `.pdf` (for example `2025-ai-hackathon-winner.jpg`).
-2. Add one row to the Certificates table in the root `README.md`, keeping the newest year at the top.
-3. Commit the change.
+## Adding a new certificate
+
+1. Pick the right folder from the table above.
+2. Save the file as a JPG, PNG or PDF named `YYYY-short-name`, for example `2026-itu-academy-data-hackathon.jpg`. Resize large photos to about 2000 px wide and remove location (GPS) data from phone photos.
+3. Before uploading, check that the image shows no phone number, NID or student ID. If it does, cover that part first.
+4. Upload the file into that folder.
+5. Add one row to the matching table in the profile `README.md`, keeping the newest year at the top. In the Competitive table, keep international competitions above national ones.
+6. Commit the change.
+
+Example link for a new row: `[View](certificates/competitive/2026-itu-academy-data-hackathon.jpg)`
