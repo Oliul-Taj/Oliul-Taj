@@ -90,6 +90,18 @@ I'm an Electronics & Telecommunication engineer from **RUET** who works where in
 
 ---
 
+### 📜 Certificates
+| Certificate | Issuer | Year | File |
+|---|---|---|---|
+| Data Hackathon: Bridging the digital divide by uncovering digital deserts, participation | ITU Academy | 2026 | [View](https://github.com/Oliul-Taj/connectiva/blob/main/docs/certificates/itu-academy-data-hackathon-participation.jpg) |
+| bdapps National Hackathon 2022, finalist of the Gala Round (team leader) | bdapps, Robi Axiata Ltd. | 2022 | [View](certificates/2022-bdapps-national-hackathon-finalist.jpg) |
+| Cozmo Clench competition, participation | Techfest, IIT Bombay | 2020 | [View](certificates/2020-techfest-iit-bombay-cozmo-clench.jpg) |
+| Part Design and Creation using SolidWorks and 3D Printing, 10-hour instructor-led course | CADD CORE Training Institute | 2020 | [View](certificates/2020-cadd-core-solidworks-3d-printing.jpg) |
+
+To add a certificate, see [certificates/README.md](certificates/README.md).
+
+---
+
 ### 🎓 Education
 - **B.Sc. in Electronics & Telecommunication Engineering**, Rajshahi University of Engineering & Technology (RUET), 2025
 - **Higher Secondary Certificate**, Uttara High School and College, Dhaka, 2017 (GPA 5.00/5.00)
