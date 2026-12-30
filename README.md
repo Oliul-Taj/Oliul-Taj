@@ -58,6 +58,8 @@ I'm an Electronics & Telecommunication engineer from **RUET** who works where in
 | Project | What it is | Stack |
 |---|---|---|
 | [**Connectiva**](https://github.com/Oliul-Taj/connectiva) | ML and control-theory engine that maps Bangladesh's digital divide district by district and builds policy roadmaps. **6th of 119 teams, ITU UMC Data Hackathon 2026** | Python · scikit-learn · Flask · React · Leaflet |
+| [**ShotSort**](https://github.com/Oliul-Taj/shotsort) | Sorts screenshots, photos and downloads into topic folders with offline English and Bangla OCR, keeps Excel and Word reports, and includes a guarded cleaner (Android, Windows, Linux, macOS) | Kotlin · Python · ML Kit · PowerShell |
+| [**PC Cleanup**](https://github.com/Oliul-Taj/pc-cleanup) | Cache, temp-file and tracking cleanup for Linux, Windows and macOS, with a preview before anything is deleted | Shell · PowerShell |
 | [**QASIM**](https://github.com/Oliul-Taj/QASIM) | Mobile app that turns a photo of a hand-drawn circuit into simulated node voltages. **Winner, AI Hackathon 2025** | YOLOv8 · CRNN · OpenCV · NGSPICE · FastAPI · Flutter |
 | [**Mud Rover**](https://github.com/Oliul-Taj/mud-rover-tough-terrain-rover) | Compact low-cost rover for sand, mud and slopes. **Published in Springer LNNS** · 2nd Runner-Up, Robotronics 1.0 | ATmega · ESP32 · custom PCB |
 | [**Tokai**](https://github.com/Oliul-Taj/low-fidelity-robot-computer-vision) | Low-cost robot that finds and picks up waste bottles using deep-learning object detection. **IEEE NICS 2022 paper** | YOLOv4 · ESP32 · computer vision |
@@ -68,7 +70,7 @@ I'm an Electronics & Telecommunication engineer from **RUET** who works where in
 
 | Area | Repositories |
 |---|---|
-| Software tools | [ShotSort](https://github.com/Oliul-Taj/shotsort): sorts screenshots, photos and downloads into topic folders (Android, Windows, Linux) · [pc-cleanup](https://github.com/Oliul-Taj/pc-cleanup): cache and temp-file cleaner for Linux and Windows |
+| Software tools | [Astra Monitor fork](https://github.com/Oliul-Taj/astra-monitor): added a battery health indicator and the time left on the current charge for my laptop to the Astra Monitor GNOME extension ([release](https://github.com/Oliul-Taj/astra-monitor/releases/tag/v43-oliul.1), [pull request to the original project](https://github.com/AstraExt/astra-monitor/pull/259)) |
 | Platforms and apps | [AgriConnect](https://github.com/Oliul-Taj/agriconnect-agri-platform): farmer-support platform prototype · [Medha AI](https://github.com/Oliul-Taj/medha-ai-exam-companion): exam-prep app with a Gemini tutor · <img src="assets/selai-apa-icon.png" height="22" alt="Selai Apa icon"> [Selai Apa](https://github.com/Oliul-Taj/selai-apa-tailoring-app): tailoring app concept, 12th of 450, bdapps National Hackathon 2022 |
 | Embedded, IoT and 3D printing | [Klipper 3D print farm](https://github.com/Oliul-Taj/klipper-3d-print-farm) · [PID temperature controller](https://github.com/Oliul-Taj/pid-temperature-controller) · [IoT aquatic monitoring](https://github.com/Oliul-Taj/iot-aquatic-monitoring-esp8266) · [Automated aquarium](https://github.com/Oliul-Taj/automated-aquarium-system) · [Greenhouse hydroponics logger](https://github.com/Oliul-Taj/greenhouse-hydroponics-rpi) · [Smart helmet accident alert](https://github.com/Oliul-Taj/smart-helmet-accident-alert) · [Eco Makers recycled filament](https://github.com/Oliul-Taj/eco-makers-recycled-filament) |
 
